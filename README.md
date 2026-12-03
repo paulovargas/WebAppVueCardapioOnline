@@ -2,6 +2,10 @@
 
 Uma aplicação web para apresentar o cardápio de um restaurante, receber pedidos de reserva e organizar a operação em uma área administrativa.
 
+## Demonstração online
+
+[Acessar o Cardápio Online](https://paulovargas.github.io/WebAppVueCardapioOnline/)
+
 ## Experiência do cliente
 
 - Consulta de pratos, descrições, categorias, preços e imagens.
