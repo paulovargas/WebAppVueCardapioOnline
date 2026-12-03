@@ -11,7 +11,7 @@
                   :description="`${menu.description}`"
                   :price="`${menu.price}`"
                   :category="`${menu.category}`"
-                  :image="'http://localhost:8000' + `${menu.image}`"
+                  :image="getMenuImageUrl(menu.image)"
       />
       </div>  
       </div>  
@@ -22,7 +22,7 @@
 </template>
 
 <script>
-import api from "../../../api";
+import { getMenuImageUrl, getMenusWithFallback } from "../../../services/menuService";
 import DeliveryComponent from "../DeliveryComponent.vue";
 import CardsMenuInitComponent from "../components/CardsMenuInitComponent.vue";
 
@@ -30,22 +30,18 @@ export default {
   name: "HomeComponent",
   data() {
     return {
-      menus: {},
+      menus: [],
     };
   },
   mounted() {    
     this.getMenus();
   },
   methods: {
-    getMenus() {
-      api
-      .get("/menus")
-      .then((res) => {
-        this.menus = res.data;
-      })
-      .catch((error) => {
-        console.log(error)
-      });
+    async getMenus() {
+      this.menus = await getMenusWithFallback();
+    },
+    getMenuImageUrl(image) {
+      return getMenuImageUrl(image);
     },
   },
   components: {
