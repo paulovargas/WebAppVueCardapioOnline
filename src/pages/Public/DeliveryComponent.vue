@@ -11,8 +11,8 @@
 </template>
 
 <script>
-import SideBarComponent from "./components/SideBarComponent";
-import NavBarCmponent from "./components/NavBarComponent";
+import SideBarComponent from "./components/SideBarComponent.vue";
+import NavBarCmponent from "./components/NavBarComponent.vue";
 
 export default {
   name: "DeliveryComponent",

@@ -1,15 +1,15 @@
 import { createRouter, createWebHistory } from "vue-router";
 
 //import DeliveryComponent from "./pages/Public/DeliveryComponent"
-import ReservationComponent from './pages/Public/reservation/ReservationComponent'
-import HomeComponent from "./pages/home/HomeComponent";
-import HomeDeliveryComponent from "./pages/Public/home/HomeComponent";
-import LoginComponent from "./pages/login/LoginComponent";
-import MenuComponent from "./pages/menu/MenuComponent";
-import RegisterCategoryComponent from "./pages/registerCategory/RegisterCategoryComponent";
-import RegisterMenuComponent from "./pages/registerMenu/RegisterMenuComponent";
-import RegisterUserComponent from "./pages/registerUser/RegisterUserComponent";
-import UsersComponent from "./pages/users/UsersComponent";
+import ReservationComponent from './pages/Public/reservation/ReservationComponent.vue'
+import HomeComponent from "./pages/home/HomeComponent.vue";
+import HomeDeliveryComponent from "./pages/Public/home/HomeComponent.vue";
+import LoginComponent from "./pages/login/LoginComponent.vue";
+import MenuComponent from "./pages/menu/MenuComponent.vue";
+import RegisterCategoryComponent from "./pages/registerCategory/RegisterCategoryComponent.vue";
+import RegisterMenuComponent from "./pages/registerMenu/RegisterMenuComponent.vue";
+import RegisterUserComponent from "./pages/registerUser/RegisterUserComponent.vue";
+import UsersComponent from "./pages/users/UsersComponent.vue";
 
 const routes = [
   {
