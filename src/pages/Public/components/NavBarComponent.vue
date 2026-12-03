@@ -2,9 +2,9 @@
   <header class="public-navbar">
     <img src="../../../assets/logo_branco.png" />
     <h1 class="logout">Delivery</h1>
-    <a href="/login" class="logout"
+    <router-link :to="{ name: 'login' }" class="logout"
       >Entrar no Sistema <i class="fa fa-sign-out-alt"></i
-    ></a>
+    ></router-link>
   </header>
 </template>
 
