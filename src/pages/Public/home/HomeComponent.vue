@@ -56,15 +56,11 @@ export default {
 </script>
 <style scoped>
 .page {
-  width: 90%;
-  position: absolute;
-  bottom: 0;
-  top: 130px;
-  overflow: auto;
-  margin-top: 85px;
+  width: 100%;
+  margin: 0;
   flex-wrap: wrap;
 }
-.card{
-  justify-content: center;
+.content-pages > h1 {
+  margin: 0 0 1rem;
 }
 </style>

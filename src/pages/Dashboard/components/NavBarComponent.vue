@@ -1,10 +1,10 @@
 <template>
-  <div class="navbar">
+  <header class="dashboard-navbar">
     <img src="../../../assets/logo_branco.png" />
     <a href="" @click.prevent="logout" class="logout"
       >Sair <i class="fa fa-sign-out-alt"></i
     ></a>
-  </div>
+  </header>
 </template>
 
 <script>
@@ -18,13 +18,3 @@ export default {
   },
 };
 </script>
-
-<style lang="scss">
-.navbar {
-  .logout {
-    text-decoration: none;
-    justify-content: end;
-    color: #fff;
-  }
-}
-</style>

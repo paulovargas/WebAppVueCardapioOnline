@@ -2,7 +2,7 @@
   <div class="main">
     <div class="sidebar"><SideBarComponent /></div>
     <div class="content-right">
-      <div class="navbar"><NavBarCmponent /></div>
+      <div class="header-slot"><NavBarCmponent /></div>
       <div class="pages">
         <slot></slot>
       </div>
